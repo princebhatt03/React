@@ -1,0 +1,17 @@
+Commands for Creating Vite + React App
+
+1. npm create vite@latest APP_NAME --template react
+
+2. select Package Name
+
+3. Select react
+
+4. Select JavaScipt
+
+5. cd APP_NAME
+
+6. npm install
+
+7. code . (for opening in vs code) 
+
+** These are comnands for creating Vite React Application **

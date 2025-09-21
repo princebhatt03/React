@@ -1,0 +1,23 @@
+Commands for Setting up Tailwind in React
+
+npm install -D tailwindcss postcss autoprefixer
+
+npx tailwindcss init -p
+
+Now a new File (tailwind.config.js is created)
+Paste the following in place of content.
+
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+ 
+Now Paste the Following in the index.css file
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+npm run dev
+
+Tailwind can now used with React + Vite App
